@@ -1,0 +1,1034 @@
+# Translation of Themes - Fameup in Spanish (Ecuador)
+# This file is distributed under the same license as the Themes - Fameup package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-05-31 10:11:04+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es_EC\n"
+"Project-Id-Version: Themes - Fameup\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Fameup"
+msgstr "Fameup"
+
+#. Description of the theme
+#: style.css inc/ansar/admin/getting-started.php:88
+#, gp-priority: high
+msgid "Fameup is a fast, clean, modern-looking Best Responsive Blog, News, Magazine WordPress theme. The theme is fully widgetized, so users can manage the content by using easy to use widgets. Fameup is suitable for dynamic blog, news, newspapers, magazine, publishers, blogs, editors, online and gaming magazines, newsportals,personal blogs, newspaper, publishing or review siteand any creative website. Fameup is SEO friendly, WPML,Elementor,Gutenberg, translation and RTL ready. Live preview : https://demos.themeansar.com/fameup-demos/ and documentation at https://docs.themeansar.com/docs/fameup/"
+msgstr "Fameup es un tema para WordPress rápido, limpio, de aspecto moderno, adaptable y para revistas de noticias. El tema está lleno de widgets, por lo que usuarios pueden gestionar el contenido mediante el uso de widgets fáciles de usar. Fameup es adecuado para noticias dinámicas, periódicos, revistas, editoriales, blogs, editores, revistas online y de juegos, portales de noticias, blogs personales, periódicos, sitios de publicación o de revisión y cualquier web creativa. Fameup es compatible con SEO, WPML, Elementor, Gutenberg, traducción y RTL. Vista previa en vivo: https://demos.themeansar.com/fameup-demos/ y documentación en https://docs.themeansar.com/docs/fameup/"
+
+#: inc/ansar/customize/theme-options.php:974
+msgid "Scroller"
+msgstr "Scroller"
+
+#: inc/ansar/customize/theme-options.php:987
+msgid "Show Scroller"
+msgstr "Mostrar el scroller"
+
+#: inc/ansar/customize/theme-options.php:1747
+msgid "Logo Width"
+msgstr "Anchura del logotipo"
+
+#: inc/ansar/customize/theme-options.php:1762
+msgid "Logo Height"
+msgstr "Altura del logotipo"
+
+#: inc/ansar/customize/theme-options.php:1710
+msgid "Footer Options"
+msgstr "Opciones del pie de página"
+
+#: inc/ansar/customize/theme-options.php:1775
+msgid "Background Image"
+msgstr "Imagen del fondo"
+
+#: inc/ansar/customize/frontpage-options.php:164
+#: inc/ansar/customize/theme-options.php:616
+#: inc/ansar/customize/theme-options.php:1796
+msgid "Text Color"
+msgstr "Color del texto"
+
+#: inc/ansar/customize/theme-options.php:1810
+msgid "Select Column Layout"
+msgstr "Seleccionar el diseño de las columnas"
+
+#: inc/ansar/customize/theme-options.php:1991
+msgid "Pinterest URL"
+msgstr "URL de Pinterest"
+
+#: inc/ansar/fameup-custom-navwalker.php:207
+msgid "Add a menu"
+msgstr "Añadir un menú"
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/ansar/template-functions.php:157 inc/ansar/template-tags.php:57
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "Editar <span class=\"screen-reader-text\">%s</span>"
+
+#: inc/ansar/widgets/widget-author-info.php:17
+msgid "AR: Author Info"
+msgstr "AR: Información del autor"
+
+#: inc/ansar/widgets/widget-author-info.php:132
+msgid "Author Image"
+msgstr "Imagen del autor"
+
+#: inc/ansar/widgets/widget-author-info.php:138
+#: inc/ansar/widgets/widget-author-info.php:145
+#: inc/ansar/widgets/widget-image-ads.php:80
+#: inc/ansar/widgets/widget-image-ads.php:87
+msgid "Upload Image"
+msgstr "Subir una imagen"
+
+#: inc/ansar/widgets/widget-author-info.php:149
+msgid "Name"
+msgstr "Nombre"
+
+#: inc/ansar/widgets/widget-author-info.php:154
+msgid "Description"
+msgstr "Descripción"
+
+#: inc/ansar/widgets/widget-author-info.php:184
+msgid "Instagram"
+msgstr "Instagram"
+
+#: inc/ansar/widgets/widget-author-info.php:195
+msgid "Youtube"
+msgstr "YouTube"
+
+#: inc/ansar/widgets/widget-design-slider.php:20
+#: inc/ansar/widgets/widget-posts-slider.php:20
+msgid "Displays posts slider from selected category."
+msgstr "Muestra el carrusel de entradas de la categoría seleccionada."
+
+#: inc/ansar/widgets/widget-design-slider.php:24
+msgid "AR: 3 Column Posts Slider"
+msgstr "AR: Carrusel de entradas de 3 columnas"
+
+#: inc/ansar/widgets/widget-design-slider.php:109
+#: inc/ansar/widgets/widget-latest-news.php:113
+#: inc/ansar/widgets/widget-posts-list.php:119
+#: inc/ansar/widgets/widget-posts-slider.php:112
+msgid "Yes"
+msgstr "Sí"
+
+#: inc/ansar/widgets/widget-design-slider.php:110
+#: inc/ansar/widgets/widget-latest-news.php:114
+#: inc/ansar/widgets/widget-posts-list.php:120
+#: inc/ansar/widgets/widget-posts-slider.php:113
+msgid "No"
+msgstr "No"
+
+#: inc/ansar/widgets/widget-design-slider.php:117
+#: inc/ansar/widgets/widget-latest-news.php:123
+#: inc/ansar/widgets/widget-posts-carousel.php:123
+#: inc/ansar/widgets/widget-posts-list.php:129
+#: inc/ansar/widgets/widget-posts-slider.php:122
+msgid "Select category"
+msgstr "Seleccionar la categoría"
+
+#: inc/ansar/widgets/widget-featured-post-widget.php:10
+msgid "Featured Posts List"
+msgstr "Lista de entradas destacadas"
+
+#: inc/ansar/widgets/widget-featured-post-widget.php:110
+#: inc/ansar/widgets/widgets-common-functions.php:24
+msgid "Select Category"
+msgstr "Seleccionar la categoría"
+
+#: inc/ansar/widgets/widget-featured-post-widget.php:114
+#: inc/ansar/widgets/widget-tab-widget.php:217
+#: inc/ansar/widgets/widget-tab-widget.php:237
+#: inc/ansar/widgets/widget-tab-widget.php:256
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#: inc/ansar/widgets/widget-image-ads.php:18
+msgid "AR: Image Ads"
+msgstr "AR: Anuncios de imagen"
+
+#: inc/ansar/widgets/widget-latest-news.php:20
+msgid "Displays posts from selected category in single column."
+msgstr "Muestra las entradas de la categoría seleccionada en una columna individual."
+
+#: inc/ansar/widgets/widget-latest-news.php:24
+msgid "AR: Latest News Post"
+msgstr "AR: Últimas entradas recientes"
+
+#: inc/ansar/widgets/widget-latest-news.php:125
+msgid "Show excerpt"
+msgstr "Mostrar el extracto"
+
+#: inc/ansar/widgets/widget-posts-carousel.php:20
+msgid "Displays posts carousel from selected category."
+msgstr "Muestra el carrusel de entradas de la categoría seleccionada."
+
+#: inc/ansar/widgets/widget-posts-carousel.php:24
+msgid "AR: Posts Carousel"
+msgstr "AR: Carrusel de entradas"
+
+#: inc/ansar/widgets/widget-posts-double-category.php:20
+msgid "Displays posts from 2 selected categories in double column."
+msgstr "Muestra las entradas de 2 categorías seleccionadas en doble columna."
+
+#: inc/ansar/widgets/widget-posts-double-category.php:24
+msgid "AR: Double Categories Posts"
+msgstr "AR: Entradas de categorías dobles"
+
+#: inc/ansar/widgets/widget-posts-double-category.php:226
+msgid "Title 1"
+msgstr "Título 1"
+
+#: inc/ansar/widgets/widget-posts-double-category.php:227
+msgid "Select category 1"
+msgstr "Seleccionar la categoría 1"
+
+#: inc/ansar/widgets/widget-posts-double-category.php:228
+msgid "Title 2"
+msgstr "Título 2"
+
+#: inc/ansar/widgets/widget-posts-double-category.php:229
+msgid "Select category 2"
+msgstr "Seleccionar la categoría 2"
+
+#: inc/ansar/widgets/widget-posts-list.php:20
+msgid "Displays posts from selected category in a list."
+msgstr "Muestra las entradas de la categoría seleccionada en una lista."
+
+#: inc/ansar/widgets/widget-posts-list.php:24
+msgid "AR: Posts List"
+msgstr "AR: Lista de entradas"
+
+#: inc/ansar/widgets/widget-posts-list.php:128
+msgid "Posts List"
+msgstr "Lista de entradas"
+
+#: inc/ansar/widgets/widget-posts-slider.php:24
+msgid "AR: Posts Slider"
+msgstr "AR: Carrusel de entradas"
+
+#: inc/ansar/widgets/widget-posts-slider.php:130
+msgid "Select column"
+msgstr "Seleccionar la columna"
+
+#: inc/ansar/widgets/widget-tab-widget.php:9
+msgid "AR: Tabbed Posts"
+msgstr "AR: Entradas con pestañas"
+
+#: inc/ansar/widgets/widgets-base.php:196
+msgid "Upload"
+msgstr "Subir"
+
+#: inc/ansar/widgets/widgets-base.php:197
+msgid "Select Image"
+msgstr "Seleccionar una imagen"
+
+#: inc/ansar/widgets/widgets-base.php:198
+msgid "Choose Image"
+msgstr "Elegir la imagen"
+
+#: inc/ansar/widgets/widgets-base.php:209
+msgctxt "Remove"
+msgid "X"
+msgstr "X"
+
+#: index-banner.php:16 index-banner.php:21
+msgid "Home"
+msgstr "Inicio"
+
+#. translators: %s: search term
+#: search.php:13
+msgid "Search Results for: %s"
+msgstr "Resultados de la búsqueda de: %s"
+
+#: search.php:41
+msgid "Nothing Found"
+msgstr "No se ha encontrado nada"
+
+#: search.php:43
+msgid "Sorry, but nothing matched your search criteria. Please try again with some different keywords."
+msgstr "Lo siento, pero no hay nada que coincida con tu criterio de búsqueda. Por favor, inténtalo de nuevo con algunas palabras clave diferentes."
+
+#: searchform.php:3
+msgctxt "placeholder"
+msgid "Search"
+msgstr "Buscar"
+
+#: single.php:28
+msgid "Permalink to: "
+msgstr "Enlace permanente a: "
+
+#: single.php:40 single.php:109
+msgid "By"
+msgstr "Por"
+
+#. Template Name of the theme
+msgid "Full Width Page"
+msgstr "Página de ancho completo"
+
+#. Template Name of the theme
+msgid "Page Builder Template"
+msgstr "Plantilla del maquetador de páginas"
+
+#. Template Name of the theme
+msgid "Frontpage"
+msgstr "Portada"
+
+#: inc/ansar/admin/getting-started.php:165
+msgid "Get started with Fameup"
+msgstr "Primeros pasos con Fameup"
+
+#: inc/ansar/admin/tabs/getting-started-panel.php:14
+msgid "Fameup Documentation"
+msgstr "Documentación de Fameup"
+
+#: inc/ansar/admin/tabs/getting-started-panel.php:15
+msgid "Fameup Support"
+msgstr "Soporte de Fameup"
+
+#: inc/ansar/admin/tabs/getting-started-panel.php:15
+msgid "Documentation"
+msgstr "Documentación"
+
+#: inc/ansar/admin/tabs/getting-started-panel.php:18
+#: inc/ansar/admin/tabs/getting-started-panel.php:19
+msgid "Go to the Customizer"
+msgstr "Ir al personalizador"
+
+#: inc/ansar/admin/tabs/getting-started-panel.php:19
+msgid "Visit the Support"
+msgstr "Visitar el soporte"
+
+#: inc/ansar/admin/tabs/recommended-plugins-panel.php:28
+msgid "Ansar Demo Import"
+msgstr "Ansar Demo Import"
+
+#: inc/ansar/admin/tabs/useful-plugin-panel.php:38
+msgid "To display the contact form, please install the Contact Form 7 plugin."
+msgstr "Para mostrar el formulario de contacto, por favor, instala el plugin Contact Form 7."
+
+#: inc/ansar/admin/tabs/useful-plugin-panel.php:42
+msgid "To display the Woocommerce layout, please install the Woocommerce plugin."
+msgstr "Para mostrar el diseño de WooCommerce, por favor, instala el plugin WooCommerce."
+
+#: inc/ansar/admin/tabs/useful-plugin-panel.php:46
+msgid "To use the Elementor layouts and pages, install the Elementor plugin."
+msgstr "Para usar los diseños y páginas de Elementor, instala el plugin Elementor."
+
+#: inc/ansar/custom-control/custom_tab_control/custom_tab_control_class.php:40
+msgid "General"
+msgstr "General"
+
+#: inc/ansar/custom-control/custom_tab_control/custom_tab_control_class.php:42
+msgid "Style"
+msgstr "Estilo"
+
+#: inc/ansar/custom-control/custom_tab_control/custom_tab_control_class.php:44
+msgid "Sharing Social Icons"
+msgstr "Iconos sociales para compartir"
+
+#: inc/ansar/customize-pro/class-customize.php:64
+msgid "Fameup Pro Available!"
+msgstr "¡Fameup Pro está disponible!"
+
+#: inc/ansar/customize-pro/class-customize.php:65
+msgid "Go Pro"
+msgstr "Ir a la versión Pro"
+
+#: inc/ansar/customize/customizer-control.php:158
+msgid "All"
+msgstr "Todo"
+
+#: inc/ansar/customize/customizer-default.php:24
+#: inc/ansar/customize/customizer-default.php:51
+#: inc/ansar/widgets/widget-tab-widget.php:194
+msgid "Trending"
+msgstr "Tendencia"
+
+#: inc/ansar/customize/customizer-default.php:37
+msgid "Top Tags"
+msgstr "Etiquetas principales"
+
+#: inc/ansar/customize/customizer-default.php:49
+#: inc/ansar/widgets/widget-tab-widget.php:200
+msgid "Latest"
+msgstr "Últimas"
+
+#: inc/ansar/customize/customizer-default.php:50
+#: inc/ansar/widgets/widget-tab-widget.php:197
+msgid "Popular"
+msgstr "Populares"
+
+#: inc/ansar/customize/customizer-default.php:57
+msgid "Featured Story"
+msgstr "Historia destacada"
+
+#: inc/ansar/customize/customizer-default.php:89
+msgid "You may have missed"
+msgstr "Puede que te hayas perdido"
+
+#: inc/ansar/customize/customizer.php:329
+msgid "Site Title Size"
+msgstr "Tamaño del título del sitio"
+
+#: inc/ansar/customize/frontpage-featured.php:21
+#: inc/ansar/customize/frontpage-featured.php:39
+msgid "Featured Links"
+msgstr "Enlaces destacados"
+
+#: inc/ansar/customize/frontpage-featured.php:53
+msgid "Hide/Show Featured Links"
+msgstr "Mostrar/ocultar la imagen destacada"
+
+#: inc/ansar/customize/frontpage-featured.php:71
+#: inc/ansar/customize/frontpage-featured.php:158
+#: inc/ansar/customize/frontpage-featured.php:247
+msgid "Featured Post"
+msgstr "Entrada destacada"
+
+#: inc/ansar/customize/frontpage-featured.php:89
+#: inc/ansar/customize/frontpage-featured.php:176
+#: inc/ansar/customize/frontpage-featured.php:265
+#: inc/ansar/widgets/widget-image-ads.php:74
+msgid "Image"
+msgstr "Imagen"
+
+#: inc/ansar/customize/frontpage-featured.php:106
+#: inc/ansar/customize/frontpage-featured.php:195
+#: inc/ansar/customize/frontpage-featured.php:284
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: inc/ansar/customize/frontpage-featured.php:123
+#: inc/ansar/customize/frontpage-featured.php:212
+#: inc/ansar/customize/frontpage-featured.php:301
+msgid "Button Link"
+msgstr "Enlace del botón"
+
+#: inc/ansar/customize/frontpage-options.php:26
+#: inc/ansar/customize/frontpage-options.php:155
+#: inc/ansar/customize/theme-options.php:1787
+msgid "Overlay Color"
+msgstr "Color de superposición"
+
+#: inc/ansar/customize/frontpage-options.php:41
+msgid "Remove Image Overlay"
+msgstr "Eliminar la superposición de la imagen"
+
+#: inc/ansar/customize/frontpage-options.php:57
+msgid "Height"
+msgstr "Altura"
+
+#: inc/ansar/customize/frontpage-options.php:67
+msgid "Featured Slider"
+msgstr "Carrusel destacado"
+
+#: inc/ansar/customize/frontpage-options.php:107
+msgid "Enable Slider Banner Section"
+msgstr "Activar la sección del carrusel del banner"
+
+#: inc/ansar/customize/theme-options.php:107
+msgid "Recommended Size %1$s px X %2$s px"
+msgstr "Tamaño recomendado %1$s px X %2$s px"
+
+#: inc/ansar/customize/frontpage-featured.php:139
+#: inc/ansar/customize/frontpage-featured.php:228
+#: inc/ansar/customize/frontpage-featured.php:317
+#: inc/ansar/customize/theme-options.php:141
+#: inc/ansar/customize/theme-options.php:386
+#: inc/ansar/customize/theme-options.php:418
+#: inc/ansar/customize/theme-options.php:450
+#: inc/ansar/customize/theme-options.php:482
+#: inc/ansar/customize/theme-options.php:514
+#: inc/ansar/customize/theme-options.php:546
+#: inc/ansar/customize/theme-options.php:578
+#: inc/ansar/customize/theme-options.php:742
+#: inc/ansar/customize/theme-options.php:1855
+#: inc/ansar/customize/theme-options.php:1885
+#: inc/ansar/customize/theme-options.php:1915
+#: inc/ansar/customize/theme-options.php:1945
+#: inc/ansar/customize/theme-options.php:1975
+#: inc/ansar/customize/theme-options.php:2005
+#: inc/ansar/customize/theme-options.php:2035
+#: inc/ansar/widgets/widget-author-info.php:229
+#: inc/ansar/widgets/widget-image-ads.php:104
+msgid "Open link in a new tab"
+msgstr "Abrir el enlace en una nueva pestaña"
+
+#: inc/ansar/customize/frontpage-options.php:124
+#: inc/ansar/customize/theme-options.php:1223
+#: inc/ansar/widgets/widget-tab-widget.php:213
+#: inc/ansar/widgets/widget-tab-widget.php:233
+#: inc/ansar/widgets/widget-tab-widget.php:252
+msgid "Category"
+msgstr "Categoría"
+
+#: inc/ansar/customize/frontpage-options.php:125
+msgid "Posts to be shown on banner slider section"
+msgstr "Entradas a mostrar en la sección del carrusel del banner"
+
+#: inc/ansar/customize/frontpage-options.php:143
+msgid "Show Slider Overlay"
+msgstr "Mostrar la superposición del carrusel"
+
+#: inc/ansar/customize/frontpage-options.php:178
+msgid "TItle font Size"
+msgstr "Tamaño de la fuente del título"
+
+#: inc/ansar/customize/frontpage-options.php:192
+msgid "Show Icon"
+msgstr "Mostrar el icono"
+
+#: inc/ansar/customize/frontpage-options.php:206
+msgid "Show Category"
+msgstr "Mostrar la categoría"
+
+#: inc/ansar/customize/frontpage-options.php:220
+msgid "Show Author,Date,Comment"
+msgstr "Mostrar el autor, la fecha y los comentarios"
+
+#: inc/ansar/customize/theme-layout.php:12
+msgid "General Layout"
+msgstr "Diseño general"
+
+#: inc/ansar/customize/theme-layout.php:20
+#: inc/ansar/customize/theme-layout.php:36
+msgid "Sidebar Width"
+msgstr "Ancho de la barra lateral"
+
+#: inc/ansar/customize/theme-layout.php:46
+#: inc/ansar/customize/theme-layout.php:66
+msgid "Blog Layout"
+msgstr "Diseño del blog"
+
+#: inc/ansar/customize/theme-layout.php:103
+msgid "Content Layout"
+msgstr "Diseño del contenido"
+
+#: inc/ansar/customize/theme-layout.php:124
+#: inc/ansar/customize/theme-options.php:1074
+msgid "Archive Pages Layout"
+msgstr "Diseño de las páginas de archivo"
+
+#: inc/ansar/customize/theme-layout.php:171
+#: inc/ansar/customize/theme-options.php:1118
+msgid "Single Blog Pages"
+msgstr "Páginas de blog individuales"
+
+#: inc/ansar/customize/theme-options.php:79
+msgid "Theme Options"
+msgstr "Opciones del tema"
+
+#: inc/ansar/customize/theme-options.php:155
+msgid "Typography"
+msgstr "Tipografía"
+
+#: inc/ansar/customize/theme-options.php:170
+msgid "Site Title"
+msgstr "Título del sitio"
+
+#: inc/ansar/customize/theme-options.php:189
+msgid "Sidebar Widgets"
+msgstr "Widgets de la barra lateral"
+
+#: inc/ansar/customize/theme-options.php:203
+#: inc/ansar/customize/theme-options.php:711
+#: inc/ansar/customize/theme-options.php:845
+#: inc/ansar/customize/theme-options.php:1584
+#: inc/ansar/customize/theme-options.php:1701
+#: inc/ansar/widgets/widget-author-info.php:128
+#: inc/ansar/widgets/widget-design-slider.php:115
+#: inc/ansar/widgets/widget-posts-list.php:128
+#: inc/ansar/widgets/widget-posts-slider.php:120
+msgid "Title"
+msgstr "Título"
+
+#: inc/ansar/customize/theme-options.php:220
+msgid "Font size"
+msgstr "Tamaño de la fuente"
+
+#: inc/ansar/customize/theme-options.php:225
+msgid "Pixels"
+msgstr "Píxeles"
+
+#: inc/ansar/customize/theme-options.php:229
+msgid "Top Bar"
+msgstr "Barra superior"
+
+#: inc/ansar/customize/theme-options.php:275
+msgid "Date"
+msgstr "Fecha"
+
+#: inc/ansar/customize/theme-options.php:289
+#: inc/ansar/customize/theme-options.php:1460
+#: inc/ansar/customize/theme-options.php:1613
+msgid "Show Date"
+msgstr "Mostrar la fecha"
+
+#: inc/ansar/customize/theme-options.php:319
+msgid "Date in header display type:"
+msgstr "Tipo de visualización de la fecha en la cabecera:"
+
+#: inc/ansar/customize/theme-options.php:321
+msgid "Theme Default Setting"
+msgstr "Ajustes por defecto del tema"
+
+#: inc/ansar/customize/theme-options.php:322
+msgid "From WordPress Setting"
+msgstr "Desde los ajustes de WordPress"
+
+#: inc/ansar/customize/theme-options.php:340
+msgid "Social Icons"
+msgstr "Iconos sociales"
+
+#: inc/ansar/customize/theme-options.php:354
+#: inc/ansar/customize/theme-options.php:1825
+msgid "Show Social Icons"
+msgstr "Mostrar los iconos sociales"
+
+#: inc/ansar/customize/theme-options.php:371
+#: inc/ansar/customize/theme-options.php:1841
+msgid "Facebook URL"
+msgstr "URL de Facebook"
+
+#: inc/ansar/customize/theme-options.php:403
+#: inc/ansar/customize/theme-options.php:1871
+msgid "Twitter URL"
+msgstr "URL de Twitter"
+
+#: inc/ansar/customize/theme-options.php:435
+#: inc/ansar/customize/theme-options.php:1901
+msgid "Linkedin URL"
+msgstr "URL de LinkedIn"
+
+#: inc/ansar/customize/theme-options.php:467
+#: inc/ansar/customize/theme-options.php:1931
+msgid "Instagram URL"
+msgstr "URL de Instagram"
+
+#: inc/ansar/customize/theme-options.php:499
+#: inc/ansar/customize/theme-options.php:1961
+msgid "Youtube URL"
+msgstr "URL de YouTube"
+
+#: inc/ansar/customize/theme-options.php:531
+msgid "Pintrest URL"
+msgstr "URL de Pinterest"
+
+#: inc/ansar/customize/theme-options.php:563
+#: inc/ansar/customize/theme-options.php:2021
+msgid "Telegram URL"
+msgstr "URL de Telegram"
+
+#: inc/ansar/customize/theme-options.php:914
+msgid "Background color"
+msgstr "Color del fondo"
+
+#: inc/ansar/customize/theme-options.php:934
+msgid "Text color"
+msgstr "Color del texto"
+
+#: inc/ansar/customize/theme-options.php:625
+#: inc/ansar/customize/theme-options.php:643
+msgid "Menu"
+msgstr "Menú"
+
+#: inc/ansar/customize/theme-options.php:656
+msgid "Sidebar Widget"
+msgstr "Widget de la barra lateral"
+
+#: inc/ansar/customize/theme-options.php:670
+msgid "Subscriber Button"
+msgstr "Botón de suscripción"
+
+#: inc/ansar/customize/theme-options.php:704
+#: inc/ansar/hooks/hook-header-menu-section.php:94
+msgid "Subscribe"
+msgstr "Suscribirse"
+
+#: inc/ansar/customize/theme-options.php:726
+#: inc/ansar/widgets/widget-image-ads.php:94
+msgid "Link"
+msgstr "Enlace"
+
+#: inc/ansar/customize/theme-options.php:757
+msgid "Search"
+msgstr "Buscar"
+
+#: inc/ansar/customize/theme-options.php:771
+msgid "Show Dark Mode Switcher"
+msgstr "Mostrar el conmutador de modo oscuro"
+
+#: inc/ansar/customize/theme-options.php:780
+#: inc/ansar/customize/theme-options.php:816
+msgid "Breaking News"
+msgstr "Últimas noticias"
+
+#: inc/ansar/customize/theme-options.php:829
+msgid "Show Breaking News"
+msgstr "Mostrar las últimas noticias"
+
+#: inc/ansar/customize/theme-options.php:863
+msgid "Marquee"
+msgstr "Marcador"
+
+#: inc/ansar/customize/theme-options.php:864
+msgid "Flip"
+msgstr "Voltear"
+
+#: inc/ansar/customize/theme-options.php:877
+msgid "Show Image"
+msgstr "Mostrar la imagen"
+
+#: inc/ansar/customize/theme-options.php:893
+msgid "Breaking News Posts Category"
+msgstr "Categoría de entradas de últimas noticias"
+
+#: inc/ansar/customize/theme-options.php:894
+msgid "Posts to be shown on Breaking posts"
+msgstr "Entradas a mostrar en las últimas entradas"
+
+#: inc/ansar/customize/theme-options.php:942
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: inc/ansar/customize/theme-options.php:1045
+msgid "Header Layout Settings"
+msgstr "Ajuste del diseño de la cabecera"
+
+#: inc/ansar/customize/theme-options.php:1055
+msgid "Content Layout Settings"
+msgstr "Ajustes del diseño del contenido"
+
+#: inc/ansar/customize/theme-options.php:1151
+msgid "Blog Page"
+msgstr "Página del blog"
+
+#: inc/ansar/customize/theme-options.php:1194
+msgid "Post Meta"
+msgstr "Meta de la entrada"
+
+#: inc/ansar/customize/theme-options.php:1208
+msgid "Drop Caps (First Big Letter)"
+msgstr "Letras capitales (primera letra grande)"
+
+#: inc/ansar/customize/theme-options.php:1238
+msgid "Date and Author"
+msgstr "Fecha y autor"
+
+#: inc/ansar/customize/theme-options.php:1242
+msgid "Show Date and Author"
+msgstr "Mostrar la fecha y el autor"
+
+#: inc/ansar/customize/theme-options.php:1243
+msgid "Show Date Only"
+msgstr "Mostrar solo la fecha"
+
+#: inc/ansar/customize/theme-options.php:1244
+msgid "Show Author Only"
+msgstr "Mostrar solo el autor"
+
+#: inc/ansar/customize/theme-options.php:1245
+msgid "Hide All"
+msgstr "Ocultar todo"
+
+#: inc/ansar/customize/theme-options.php:1258 inc/ansar/template-tags.php:116
+msgid "Comments"
+msgstr "Comentarios"
+
+#: inc/ansar/customize/theme-options.php:1272
+#: inc/ansar/customize/theme-options.php:1505
+msgid "Show Sharing Icons"
+msgstr "Mostrar los botones para compartir"
+
+#: inc/ansar/customize/theme-options.php:1290
+msgid "Pagination"
+msgstr "Paginación"
+
+#: inc/ansar/customize/theme-options.php:1304
+msgid "Show Next Pagination"
+msgstr "Mostrar la siguiente paginación"
+
+#: inc/ansar/customize/theme-options.php:1319
+#: inc/ansar/widgets/widget-author-info.php:162
+msgid "Facebook"
+msgstr "Facebook"
+
+#: inc/ansar/customize/theme-options.php:1333
+#: inc/ansar/widgets/widget-author-info.php:173
+msgid "Twitter"
+msgstr "Twitter"
+
+#: inc/ansar/customize/theme-options.php:1347
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: inc/ansar/customize/theme-options.php:1361
+#: inc/ansar/widgets/widget-author-info.php:206
+msgid "Linkedin"
+msgstr "LinkedIn"
+
+#: inc/ansar/customize/theme-options.php:1375
+#: inc/ansar/widgets/widget-author-info.php:217
+msgid "Pintrest"
+msgstr "Pinterest"
+
+#: inc/ansar/customize/theme-options.php:1389
+msgid "Telegram"
+msgstr "Telegram"
+
+#: inc/ansar/customize/theme-options.php:1399
+msgid "Single Page"
+msgstr "Página Individual"
+
+#: inc/ansar/customize/theme-options.php:1418
+msgid "Single Post"
+msgstr "Entrada individual"
+
+#: inc/ansar/customize/theme-options.php:1432
+#: inc/ansar/customize/theme-options.php:1599
+msgid "Show Categories"
+msgstr "Mostrar las categorías"
+
+#: inc/ansar/customize/theme-options.php:1446
+#: inc/ansar/customize/theme-options.php:1537
+msgid "Show Author Details"
+msgstr "Mostrar los detalles del autor"
+
+#: inc/ansar/customize/theme-options.php:1474
+msgid "Show Tag"
+msgstr "Mostrar las etiquetas"
+
+#: inc/ansar/customize/theme-options.php:1490
+msgid "Show Featured Image"
+msgstr "Mostrar la imagen destacada"
+
+#: inc/ansar/customize/theme-options.php:1556 single.php:119
+msgid "Related Post"
+msgstr "Entradas relacionadas"
+
+#: inc/ansar/customize/theme-options.php:1569
+msgid "Show Related Posts"
+msgstr "Mostrar las entradas relacionadas"
+
+#: inc/ansar/customize/theme-options.php:1577
+msgid "Related Posts"
+msgstr "Entradas relacionadas"
+
+#: inc/ansar/customize/theme-options.php:1641
+msgid "Show Comments"
+msgstr "Mostrar los comentarios"
+
+#: inc/ansar/customize/theme-options.php:1627
+msgid "Show Author Name"
+msgstr "Mostrar el nombre del autor"
+
+#: inc/ansar/customize/theme-options.php:1650
+msgid "You Missed Section"
+msgstr "Sección «Te has perdido»"
+
+#: inc/ansar/customize/theme-options.php:1669
+#: inc/ansar/customize/theme-options.php:1693
+#: inc/ansar/hooks/hook-footer-missed-posts.php:12
+msgid "You Missed"
+msgstr "Te has perdido"
+
+#: inc/ansar/customize/theme-options.php:1683
+msgid "Show Missed"
+msgstr "Mostrar «Te has perdido»"
+
+#: 404.php:19
+msgid "4"
+msgstr "4"
+
+#: 404.php:20
+msgid "Oops! Page not found"
+msgstr "¡Vaya! Página no encontrada"
+
+#: 404.php:21
+msgid "We are sorry, but the page you are looking for does not exist."
+msgstr "Lo siento, pero la página que estás buscando no existe."
+
+#: 404.php:22
+msgid "Go Back"
+msgstr "Volver atrás"
+
+#. translators: %s: post title
+#: comments.php:31
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un comentario en «%s»"
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:36
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s comentario en «%2$s»"
+msgstr[1] "%1$s comentarios en «%2$s»"
+
+#: comments.php:54 comments.php:75
+msgid "Comment navigation"
+msgstr "Navegación de comentarios"
+
+#: comments.php:57 comments.php:78
+msgid "Older Comments"
+msgstr "Comentarios anteriores"
+
+#: comments.php:58 comments.php:79
+msgid "Newer Comments"
+msgstr "Comentarios siguientes"
+
+#: comments.php:90
+msgid "Comments are closed."
+msgstr "Los comentarios están cerrados."
+
+#: content-grid.php:23 content.php:32 content.php:51
+#: inc/ansar/template-tags.php:202 inc/ansar/template-tags.php:229
+#: inc/ansar/widgets/widget-latest-news.php:86
+msgid "Read More"
+msgstr "Leer más"
+
+#: inc/ansar/hooks/hook-footer-section.php:93
+msgid "Proudly powered by %s"
+msgstr "Funciona gracias a %s"
+
+#: inc/ansar/hooks/hook-footer-section.php:96
+msgid "Theme: %1$s by %2$s."
+msgstr "Tema: %1$s de %2$s."
+
+#: inc/ansar/hooks/hook-footer-section.php:96
+msgid "https://themeansar.com/"
+msgstr "https://themeansar.com/"
+
+#: functions.php:112
+msgid "Primary menu"
+msgstr "Menú principal"
+
+#: functions.php:113
+msgid "Sidebar Menu"
+msgstr "Menú de la barra lateral"
+
+#: functions.php:114
+msgid "Footer menu"
+msgstr "Menú del pie de página"
+
+#: functions.php:227 inc/ansar/hooks/hook-side-menu-section.php:24
+msgid "Menu Sidebar Widget Area"
+msgstr "Área de widgets del menú de la barra lateral"
+
+#: functions.php:237
+msgid "Sidebar Widget Area"
+msgstr "Área de widgets de la barra lateral"
+
+#: functions.php:247
+msgid "Front-page Content Section"
+msgstr "Sección de contenido de la portada"
+
+#: functions.php:257
+msgid "Front-Page Sidebar Section"
+msgstr "Sección de la barra lateral de la portada"
+
+#: functions.php:267
+msgid "Footer Widget Area"
+msgstr "Área de widgets del pie de página"
+
+#: header.php:22
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+#: inc/ansar/admin/class-getting-start-plugin-helper.php:93
+msgid "Install and activate"
+msgstr "Instalar y activar"
+
+#: inc/ansar/admin/class-getting-start-plugin-helper.php:97
+msgid "Activate"
+msgstr "Activar"
+
+#: inc/ansar/admin/class-getting-start-plugin-helper.php:112
+msgid "Deactivate"
+msgstr "Desactivar "
+
+#. translators: %1$s %2$s: about
+#: inc/ansar/admin/getting-started.php:17
+msgid "About %1$s %2$s"
+msgstr "Sobre %1$s %2$s"
+
+#. translators: %1$s: welcome page
+#: inc/ansar/admin/getting-started.php:19
+#: inc/ansar/customizer-admin/fameup-admin-plugin-install.php:35
+msgid "Welcome to %1$s"
+msgstr "Bienvenido a %1$s"
+
+#: inc/ansar/admin/getting-started.php:35
+msgid "Activating "
+msgstr "Activando"
+
+#. translators: %1$s %2$s: welcome message
+#: inc/ansar/admin/getting-started.php:87
+msgid "Welcome to %1$s - Version %2$s"
+msgstr "Bienvenido a %1$s - Versión %2$s"
+
+#: inc/ansar/admin/getting-started.php:98
+msgid "Getting Started"
+msgstr "Primeros pasos"
+
+#: inc/ansar/admin/getting-started.php:104
+#: inc/ansar/admin/tabs/getting-started-panel.php:10
+#: inc/ansar/admin/tabs/getting-started-panel.php:11
+msgid "Demo Content"
+msgstr "Contenido de demostración"
+
+#: inc/ansar/admin/getting-started.php:110
+msgid "Useful Plugins"
+msgstr "Plugins útiles"
+
+#: inc/ansar/admin/getting-started.php:122
+msgid "Fameup Theme Support"
+msgstr "Soporte del tema Fameup"
+
+#: inc/ansar/admin/getting-started.php:123
+msgid "Get Support"
+msgstr "Obtener soporte"
+
+#: inc/ansar/admin/getting-started.php:126
+msgid "Your feedback is valuable to us"
+msgstr "Tus comentarios son valiosos para nosotros"
+
+#: inc/ansar/admin/getting-started.php:127
+msgid "Submit a review"
+msgstr "Enviar una valoración"
+
+#: inc/ansar/admin/getting-started.php:161
+msgid "Congratulations, Welcome to %1$s Theme"
+msgstr "Enhorabuena y bienvenido al tema %1$s"
+
+#: inc/ansar/admin/getting-started.php:163
+msgid "Thank you for choosing Fameup theme. To take full advantage of the complete features of the theme, you have to go to our %1$s welcome page %2$s."
+msgstr "Gracias por elegir el tema de Fameup. Para aprovechar al máximo las características completas del tema, tienes que ir a nuestra %1$s página de bienvenida %2$s."
+
+#: inc/ansar/hooks/hook-footer-section.php:92
+msgid "https://wordpress.org/"
+msgstr "https://es-ec.wordpress.org/"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themeansar.com/free-themes/fameup/"
+msgstr "https://themeansar.com/free-themes/fameup/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Themeansar"
+msgstr "Themeansar"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themeansar.com"
+msgstr "https://themeansar.com"
